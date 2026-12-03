@@ -1,0 +1,9 @@
+{
+  "name": "lamp-loop-lab",
+  "version": "1.0.0",
+  "description": "lamp loop lab",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": "./src/index.js"
+}
